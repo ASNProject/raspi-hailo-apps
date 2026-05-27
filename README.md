@@ -377,3 +377,9 @@ Then test detection:
 ```bash
 python basic_pipelines/detection.py
 ```
+
+### Download model
+```
+curl -L "https://hailo-model-zoo.s3.eu-west-2.amazonaws.com/ModelZoo/Compiled/v2.17.0/hailo8l/yolov8s.hef" \
+-o ~/Documents/Python/raspi-hailo-apps/models/yolov8s_h8l.hef
+```
